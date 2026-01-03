@@ -29,7 +29,7 @@ plyfile
 objaverse
 
 # zero123plus
-pytorch-lightning==2.1.2
+pytorch-lightning==2.4.0
 webdataset
 omegaconf
 megfile
